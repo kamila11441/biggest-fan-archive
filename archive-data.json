@@ -2,6 +2,14 @@
   "songs": [
     {
       "kind": "spotify",
+      "embed": "https://open.spotify.com/embed/track/28MnKcHl0XwVlmBPYS0sYH",
+      "title": "Spotify track",
+      "original": "https://open.spotify.com/track/28MnKcHl0XwVlmBPYS0sYH?si=f-46-NfaR6G5-gQsLisfFg&utm_source=copy-link",
+      "label": "im pretty sure i was blasting this on the plane on 9/11",
+      "addedAt": 1796345234049
+    },
+    {
+      "kind": "spotify",
       "embed": "https://open.spotify.com/embed/track/0BleuvVMt39PmQaukAdEcv",
       "title": "Spotify track",
       "original": "https://open.spotify.com/track/0BleuvVMt39PmQaukAdEcv?si=xkc2XfxuQsykoE3jqrYnfg&utm_source=copy-link",
